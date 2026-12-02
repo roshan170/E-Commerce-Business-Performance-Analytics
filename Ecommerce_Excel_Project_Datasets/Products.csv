@@ -1,0 +1,51 @@
+﻿Product_ID,Product_Name,Category,Unit_Price_INR,Unit_Cost_INR,Brand
+PROD0001,Wireless Earbuds,Electronics,10290.0,7839.64,Brand B
+PROD0002,Bluetooth Speaker,Electronics,12740.0,8973.14,Brand A
+PROD0003,Smart Watch,Electronics,620.0,462.1,Brand D
+PROD0004,Power Bank,Electronics,3610.0,1943.94,Brand A
+PROD0005,Keyboard,Electronics,8150.0,4733.08,Brand C
+PROD0006,Mouse,Electronics,11480.0,7198.05,Brand D
+PROD0007,Monitor,Electronics,1170.0,648.23,Brand C
+PROD0008,Webcam,Electronics,8480.0,4881.57,Brand C
+PROD0009,Headphones,Electronics,1420.0,768.72,Brand D
+PROD0010,USB Hub,Electronics,3030.0,2197.84,Brand E
+PROD0011,Men's T-Shirt,Fashion,7130.0,3737.75,Brand A
+PROD0012,Women's Kurti,Fashion,11250.0,6365.74,Brand B
+PROD0013,Jeans,Fashion,12390.0,9686.81,Brand B
+PROD0014,Sneakers,Fashion,10750.0,6159.08,Brand D
+PROD0015,Handbag,Fashion,14460.0,8628.78,Brand C
+PROD0016,Jacket,Fashion,11220.0,5944.66,Brand E
+PROD0017,Formal Shirt,Fashion,7140.0,5368.56,Brand D
+PROD0018,Sunglasses,Fashion,10660.0,6092.84,Brand A
+PROD0019,Dress,Fashion,7400.0,5775.3,Brand B
+PROD0020,Backpack,Fashion,7020.0,5030.48,Brand C
+PROD0021,Mixer Grinder,Home & Kitchen,9600.0,7376.99,Brand D
+PROD0022,Electric Kettle,Home & Kitchen,2190.0,1473.08,Brand C
+PROD0023,Cookware Set,Home & Kitchen,8020.0,4804.0,Brand D
+PROD0024,Bedsheet,Home & Kitchen,6970.0,3667.87,Brand E
+PROD0025,Storage Box,Home & Kitchen,14650.0,11134.88,Brand A
+PROD0026,Desk Lamp,Home & Kitchen,4260.0,2406.69,Brand B
+PROD0027,Water Bottle,Home & Kitchen,2460.0,1670.9,Brand A
+PROD0028,Air Fryer,Home & Kitchen,430.0,232.71,Brand E
+PROD0029,Pressure Cooker,Home & Kitchen,12670.0,8356.5,Brand A
+PROD0030,Vacuum Cleaner,Home & Kitchen,7630.0,4606.25,Brand E
+PROD0031,Face Wash,Beauty,8770.0,6895.89,Brand E
+PROD0032,Moisturizer,Beauty,6630.0,5072.51,Brand B
+PROD0033,Sunscreen,Beauty,13940.0,9389.24,Brand D
+PROD0034,Shampoo,Beauty,4920.0,3762.08,Brand C
+PROD0035,Perfume,Beauty,8410.0,6282.95,Brand D
+PROD0036,Hair Dryer,Beauty,7700.0,5109.36,Brand E
+PROD0037,Lipstick,Beauty,2080.0,1619.79,Brand E
+PROD0038,Body Lotion,Beauty,1570.0,836.21,Brand B
+PROD0039,Face Serum,Beauty,7720.0,5998.6,Brand C
+PROD0040,Makeup Kit,Beauty,13470.0,9833.14,Brand B
+PROD0041,Yoga Mat,Sports,14510.0,9092.1,Brand A
+PROD0042,Dumbbells,Sports,2090.0,1168.16,Brand D
+PROD0043,Cricket Bat,Sports,800.0,453.51,Brand E
+PROD0044,Football,Sports,13580.0,7943.17,Brand E
+PROD0045,Skipping Rope,Sports,8760.0,6144.48,Brand E
+PROD0046,Cycling Helmet,Sports,3110.0,1678.1,Brand A
+PROD0047,Running Shoes,Sports,3080.0,2146.66,Brand A
+PROD0048,Gym Bag,Sports,7860.0,5037.39,Brand E
+PROD0049,Tennis Racket,Sports,3260.0,2271.52,Brand C
+PROD0050,Fitness Band,Sports,14960.0,10867.22,Brand C
