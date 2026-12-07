@@ -1,4 +1,4 @@
-# 🛒 E-Commerce Business Performance & Customer Analyticss
+# 🛒 E-Commerce Business Performance & Customer Analytics
 
 ## 📌 Project Overview
 
